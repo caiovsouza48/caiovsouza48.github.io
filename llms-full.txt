@@ -1,0 +1,152 @@
+# Caio Vasconcelos de Souza
+
+## Senior iOS Engineer (en)
+
+Senior iOS Engineer with 9+ years of native iOS engineering in Swift and SwiftUI, focused on the mobile backend and data layer of banking and fintech apps used by millions (Itaú, Banco do Brasil, Will Bank, Itaucard). Designs offline-first architectures with SQLite and Core Data for local data caching and offline state management, keeping users' financial data available through network latency, poor connectivity, and backend outages, with background data synchronization that never breaks the user experience. Consumes gRPC services with Protocol Buffers and automated code generation, alongside REST and GraphQL APIs. Builds reactive architectures (TCA, MVVM, Combine) and Swift Concurrency (async/await, Actors) to manage concurrent data loading and UI state. Strong in iOS security fundamentals: Keychain management, certificate pinning, OAuth2 authentication flows, biometric authentication, session management, and OWASP Mobile Top 10 protection. Owns delivery end-to-end, from technical design and automated testing to CI/CD and App Store release, on remote, cross-functional teams.
+
+### Sympla · Mobile Specialist · July 2025 — Present · Remote
+
+- Own SwiftUI features end-to-end — data layer and networking design, implementation, testing, App Store release, and production monitoring — partnering with Product, Design, QA, and backend teams.
+- Built the user session module — authentication, background token and session renewal, and session revocation — keeping users securely signed in across app lifecycle states and network failures.
+- Contributed to building the in-app community module, delivering social features that connect users around events.
+- Led SPM modularization of a large-scale codebase, establishing mobile engineering standards for a scalable, testable architecture.
+- Built agentic AI tooling (LLMs) to automate Firebase Remote Config feature flags, Crashlytics crash monitoring and triage, and GitHub CI/CD orchestration — shortening feedback loops while keeping every change reviewed and tested.
+- Improved developer velocity by 33% (6→4 day cycles) and release predictability by removing development bottlenecks and owning pipeline automation.
+
+### GFT Technologies · Mobile Specialist · May 2023 — June 2025 · Remote
+
+- Delivered features for the Itaú iOS app, where accessibility (WCAG 2.1) was a mandatory requirement — implementing every screen to be fully accessible (VoiceOver, Dynamic Type, color contrast) from design through App Store release.
+- Integrated Salesforce Evergage SDK, reducing push infrastructure costs by ~30%.
+- Reduced payment module binary from ~50MB to ~5MB via Instruments profiling and modularization, improving app performance.
+- Applied SOLID and Clean Architecture across multiple iOS fintech projects.
+- Maintained CI/CD and App Store release pipelines with Fastlane and Bitrise — including code signing and provisioning profiles — across client codebases.
+
+### Will Bank · Senior iOS Developer · January 2021 — April 2023 · Remote
+
+- Designed an offline-first architecture for a digital bank serving low-income, first-time credit users on older devices with unstable connectivity — local data caching, offline state management, and background sync on reconnection, keeping the account dashboard available without a network.
+- Cut load times on low-end devices by running independent requests concurrently and reducing heavy network payloads, keeping the UI responsive under high network latency.
+- Shipped Home and credit features end-to-end — from solution design to App Store release — through MVVM-C architecture and testability patterns.
+- Built the app's mobile security module end-to-end — Keychain credential storage, certificate pinning, OAuth2 token flows, and Face ID / Touch ID — protecting against the main OWASP Mobile Top 10 vulnerabilities in a regulated fintech environment.
+- Built and maintained automated test coverage (XCTest unit + XCUITest UI tests) across critical user journeys, enforcing TDD on a high-traffic fintech app with millions of users.
+- Partnered closely with Product, Design, and engineering peers in Agile/Scrum, guiding architectural decisions so new features stayed modular and testable from inception.
+- Kept the app accessible for users new to digital banking — VoiceOver, Dynamic Type, and plain-language error states — and mentored engineers through code reviews and pairing.
+
+### Everis · Senior iOS Developer · February 2020 — January 2021 · São Paulo, SP
+
+- Designed MVVM-C architecture for the Itaucard and Hipercard banking apps.
+- Integrated UIKit, AVKit for camera scanning, Firebase Cloud Messaging push notifications, and RESTful APIs (validated with Postman) for reliability.
+- Diagnosed performance and concurrency bottlenecks with Xcode Instruments and optimized GCD usage.
+- Resolved production issues and maintained security compliance and stability for high-traffic financial apps.
+
+### Beblue · Senior iOS Developer · September 2017 — February 2020 · Ribeirão Preto, SP
+
+- Led architecture evolution from MVC to MVVM across two iOS products.
+- Applied SOLID and Clean Architecture for maintainable, testable code.
+- Integrated RESTful APIs and Core Data persistence via CocoaPods modules.
+- Mentored developers and led code reviews, improving team code quality.
+
+### Stefanini · Junior iOS Developer · August 2015 — September 2017 · Brasília, DF
+
+- Built iOS app components for Banco do Brasil in Swift and Objective-C.
+- Established coding standards and contributed to modular architecture.
+- Built a native iOS app for Federal Police with real-time GPS tracking.
+- Optimized performance and delivered reliability-critical functionality.
+
+### CBF Bid
+
+- Twitter bot built solo, scaled to 2,000+ followers via word-of-mouth.
+- Adopted by major media in Salvador, BA as a go-to information source.
+- Evolving into an AI agent with LangChain, RAG, and vector DB for queries.
+
+### Fruit Catch (https://github.com/caiovsouza48/fruitcatch)
+
+- Match-three iOS game built in Objective-C with SpriteKit and Core Graphics.
+- Real-time PvP multiplayer over TCP/IP sockets + Nextpeer SDK with Elo matchmaking.
+- Full product ownership: social login (Facebook), ads, analytics, and App Store launch.
+- Source code public on GitHub since January 2017, with Objective-C as the repository's primary language. (source: https://github.com/caiovsouza48/fruitcatch)
+
+- Universidade Católica de Brasília, Bachelor's Degree in Computer Science (2016)
+- iOS Lead Essentials, Complete senior and lead iOS essentials to develop fully multiplatform scalable applications (2025)
+
+- SWIFT / IOS: Swift 6.3, SwiftUI, UIKit, Objective-C, Native iOS, Structured Concurrency, Async/Await, Actors, GCD, Combine, Protocol-Oriented, Core Animation, Accessibility (WCAG 2.1), Localization, Push Notifications, Deep Linking, Xcode Instruments, SPM, CocoaPods
+- DATA & OFFLINE: Offline-First Architecture, SQLite, Core Data, Local Data Caching, Offline State Management, Background Data Sync, Background Tasks, Network Resilience, Firestore
+- NETWORKING: gRPC, Protocol Buffers, Code Generation, RESTful APIs, GraphQL, JSON, Postman, AWS S3
+- SECURITY: Keychain, Certificate Pinning, OAuth2, Biometric Auth (Face ID / Touch ID), Session Management, AWS Cognito, Mobile Security, OWASP Mobile Top 10
+- ARCHITECTURE: TCA, MVVM, MVVM-C, Reactive Architecture, RxSwift, Clean Architecture, SOLID Principles, Modular Architecture, VIPER, MVC
+- TESTING: Automated Testing, XCTest, Swift Testing, XCUITest (UI Tests), Unit Testing, Snapshot Testing, TDD
+- CI/CD & OPS: GitHub Actions, XcodeCloud, Fastlane, Bitrise, Jenkins, Git / GitHub, Trunk-Based Dev, Code Signing & Provisioning, App Store Release, Crashlytics, Firebase, Remote Config
+- OTHER: Agentic AI, LLMs, Python, Figma, Scrum, Kanban, Code Review, Mentoring, Technical Documentation, Cross-functional Teams
+
+## Engenheiro de Software iOS Sênior (pt-BR)
+
+Engenheiro de Software iOS Sênior com 9+ anos de experiência desenvolvendo apps nativos em Swift (incluindo as versões mais recentes da linguagem) e Objective-C, em produtos de larga escala usados por milhões de pessoas — Sympla, Itaú, Will Bank, Itaucard e Banco do Brasil. Domínio de UIKit com Auto Layout e View Code e experiência com SwiftUI. Escolhe a arquitetura mais adequada a cada problema — MVVM-C, MVVM, MVC, VIP, VIPER e Clean Architecture — avaliando trade-offs de escalabilidade, testabilidade e manutenção, e aplica princípios SOLID, Clean Code e design patterns no dia a dia. Experiência em componentização e modularização de grandes bases de código com Swift Package Manager e CocoaPods, e conhecimento sólido de concorrência: GCD (Grand Central Dispatch), DispatchQueue, DispatchGroup, Swift Concurrency e thread safety. Forte preocupação com qualidade e boas práticas: testes unitários, testes de UI e snapshot testing, evitando flaky tests e criando componentes testáveis e reutilizáveis; Integração Contínua e Distribuição Contínua (CI/CD) com Fastlane, GitLab CI, Bitrise e GitHub Actions; análise estática com SwiftLint; Feature Flags e Remote Config; Analytics, testes A/B e monitoramento de métricas com Firebase Analytics e Mixpanel; e crash reporting com Crashlytics e Sentry. Usa IA (LLMs e agentes) para acelerar a engenharia e pratica a cultura de Code Review, feedback técnico e melhoria contínua.
+
+### Sympla · Especialista Mobile (iOS) · Julho 2025 — Presente · Remoto
+
+- Liderou a modularização e componentização com Swift Package Manager (SPM) de uma base de código iOS de larga escala, definindo padrões de engenharia para uma arquitetura escalável, testável e de fácil manutenção.
+- Assume features em SwiftUI end-to-end — design técnico, camada de dados e rede, implementação, testes automatizados, release na App Store e monitoramento em produção — junto a Produto, Design, QA e backend.
+- Construiu o módulo de sessão do usuário (autenticação, renovação em background e revogação de sessão), com consumo de APIs REST e tratamento de erros em todos os estados do ciclo de vida do app e em falhas de rede.
+- Construiu ferramentas de IA agêntica (LLMs) para automatizar feature flags (Firebase Remote Config), monitoramento e triagem de crashes no Crashlytics e orquestração de CI/CD, mantendo toda mudança revisada em code review e testada.
+- Reduziu o ciclo de entrega de 6 para 4 dias (−33%) ao remover gargalos de desenvolvimento e automatizar pipelines de build e deploy.
+- Contribuiu com a construção do módulo de comunidade do app, entregando features sociais que conectam usuários em torno de eventos.
+
+### GFT Technologies · Especialista Mobile (iOS) · Maio 2023 — Junho 2025 · Remoto
+
+- Desenvolveu features para o app iOS do Itaú, usado por milhões de pessoas, implementando todas as telas com acessibilidade WCAG 2.1 obrigatória (VoiceOver, Dynamic Type, contraste).
+- Reduziu o binário do módulo de pagamento de ~50MB para ~5MB via profiling com Xcode Instruments e modularização.
+- Implementou leitura de QR code e código de barras com AVFoundation, processando as sessões de captura fora da main thread para manter a UI responsiva.
+- Aplicou SOLID e Clean Architecture em múltiplos projetos iOS de fintech, mantendo o código testável e de fácil manutenção.
+- Manteve pipelines de Integração e Distribuição Contínua (CI/CD) com Fastlane e Bitrise — automação de builds, code signing e deploys — em codebases de clientes.
+- Integrou o SDK Salesforce Evergage, reduzindo custos de infraestrutura de push em ~30%.
+
+### Will Bank · Desenvolvedor iOS Sênior · Janeiro 2021 — Abril 2023 · Remoto
+
+- Entregou features de Home e crédito end-to-end — do design de solução ao release na App Store — com arquitetura MVVM-C em um app com milhões de usuários.
+- Integrou APIs REST em arquitetura offline-first — cache local, requisições paralelas com GCD e Swift Concurrency, payloads menores e tratamento de erros para conexões instáveis.
+- Construiu e manteve a infraestrutura de testes com XCTest e XCUITest (testes unitários e de UI), praticando TDD e alta cobertura em uma grande base de código.
+- Instrumentou eventos e funis com Firebase Analytics para orientar decisões por dados e monitorar métricas de adoção de features.
+- Construiu end-to-end o módulo de segurança mobile do app, protegendo contra as principais vulnerabilidades do OWASP Mobile Top 10.
+- Conduziu code reviews reforçando princípios SOLID e boas práticas, e mentorou desenvolvedores com pair programming e feedback técnico.
+
+### Everis · Desenvolvedor iOS Sênior · Fevereiro 2020 — Janeiro 2021 · São Paulo, SP
+
+- Desenhou arquitetura MVVM-C com layouts adaptativos em UIKit para os apps Itaucard e Hipercard.
+- Diagnosticou gargalos de performance e concorrência com Xcode Instruments e otimizou o uso de GCD.
+- Integrou push notifications (Firebase Cloud Messaging) e APIs REST, mantendo a estabilidade de apps financeiros de alto tráfego.
+
+### Beblue · Desenvolvedor iOS Sênior · Setembro 2017 — Fevereiro 2020 · Ribeirão Preto, SP
+
+- Liderou a evolução de arquitetura de MVC para MVVM em dois produtos iOS, aplicando SOLID e Clean Architecture para um código testável e de fácil manutenção.
+- Integrou APIs REST e persistência com Core Data via módulos CocoaPods.
+- Mentorou desenvolvedores e liderou code reviews, elevando a qualidade de código do time.
+
+### Stefanini · Desenvolvedor iOS Júnior · Agosto 2015 — Setembro 2017 · Brasília, DF
+
+- Desenvolveu componentes do app iOS do Banco do Brasil em Swift e Objective-C.
+- Construiu app iOS nativo para a Polícia Federal com rastreamento GPS em tempo real.
+- Estabeleceu padrões de código e contribuiu com a arquitetura modular.
+
+### CBF Bid
+
+- Evoluindo para um agente de IA com LangChain, RAG e vector DB.
+- Bot para Twitter construído solo, com 2.000+ seguidores de forma orgânica.
+- Adotado pela mídia de Salvador, BA como fonte de informação.
+
+### Fruit Catch (https://github.com/caiovsouza48/fruitcatch)
+
+- Jogo iOS match-three em Objective-C com SpriteKit e Core Graphics.
+- Multiplayer PvP em tempo real via sockets TCP/IP e Nextpeer SDK com matchmaking Elo.
+- Ownership completo do produto: login social, ads, analytics e lançamento na App Store.
+- Código-fonte público no GitHub desde janeiro de 2017, com Objective-C como linguagem principal do repositório. (source: https://github.com/caiovsouza48/fruitcatch)
+
+- Universidade Católica de Brasília, Bacharelado em Ciência da Computação (2016)
+- iOS Lead Essentials, Formação sênior/lead em desenvolvimento iOS escalável e multiplataforma (2025)
+
+- LINGUAGENS & UI: Swift 6.3, Objective-C, UIKit, SwiftUI, Auto Layout, View Code, Xcode, Debugging Avançado (LLDB), Xcode Instruments, Cocoa Touch, Core Data, Push Notifications, Deep Linking, Acessibilidade (WCAG 2.1)
+- ARQUITETURA: MVVM-C, MVVM, MVC, VIP (Clean Swift), VIPER, TCA, Clean Architecture, Princípios SOLID, Clean Code, Design Patterns, Modularização, Componentização, Swift Package Manager (SPM), CocoaPods, Gerenciadores de Dependência
+- CONCORRÊNCIA: GCD (Grand Central Dispatch), DispatchQueue, DispatchGroup, Thread Safety, Multithreading, Swift Concurrency (async/await), Actors, Combine, RxSwift
+- TESTES: Testes Unitários, Testes de UI (XCUITest), Snapshot Testing, XCTest, Swift Testing, TDD, Testes de Integração, Prevenção de Flaky Tests
+- CI/CD & QUALIDADE: Integração Contínua (CI), Distribuição Contínua (CD), Fastlane, GitLab CI, GitHub Actions, Bitrise, Jenkins, Xcode Cloud, Automação de Builds e Deploys, SwiftLint, Análise Estática de Código, Danger / SonarQube, Code Signing, Code Review, Git
+- APIS, ANALYTICS & MONITORAMENTO: APIs REST, Tratamento de Erros, Modelos de Dados (JSON), GraphQL, Remote Config, Feature Flags / Feature Toggles, Testes A/B, Firebase Analytics, Mixpanel, Monitoramento de Métricas, Crashlytics, Sentry, Crash Reporting
+- IA & OUTROS: Inteligência Artificial (IA), Machine Learning, LLMs, Agentic AI, LangChain, RAG, Kotlin, Python, Scrum, Kanban, Mentoria
+

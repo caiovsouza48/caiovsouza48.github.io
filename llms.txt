@@ -1,0 +1,19 @@
+# Caio Vasconcelos de Souza
+
+> Senior iOS Engineer · Brasília, DF — Brazil
+
+Senior iOS Engineer with 9+ years of native iOS engineering in Swift and SwiftUI, focused on the mobile backend and data layer of banking and fintech apps used by millions (Itaú, Banco do Brasil, Will Bank, Itaucard). Designs offline-first architectures with SQLite and Core Data for local data caching and offline state management, keeping users' financial data available through network latency, poor connectivity, and backend outages, with background data synchronization that never breaks the user experience. Consumes gRPC services with Protocol Buffers and automated code generation, alongside REST and GraphQL APIs. Builds reactive architectures (TCA, MVVM, Combine) and Swift Concurrency (async/await, Actors) to manage concurrent data loading and UI state. Strong in iOS security fundamentals: Keychain management, certificate pinning, OAuth2 authentication flows, biometric authentication, session management, and OWASP Mobile Top 10 protection. Owns delivery end-to-end, from technical design and automated testing to CI/CD and App Store release, on remote, cross-functional teams.
+
+## CV
+
+- [Interactive CV (pt-BR / English)](index.html)
+- [CV PDF, Português](cv.pdf)
+- [CV PDF, English](cv-en.pdf)
+- [Full CV as Markdown, English and Portuguese](llms-full.txt)
+
+## Contact
+
+- Email: caio.vsouza48@gmail.com
+- LinkedIn: https://www.linkedin.com/in/cvsouza42
+- GitHub: https://github.com/caiovsouza48
+
