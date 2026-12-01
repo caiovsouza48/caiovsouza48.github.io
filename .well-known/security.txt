@@ -1,0 +1,4 @@
+Contact: mailto:caio.vsouza48@gmail.com
+Expires: 2027-11-26T00:00:00Z
+Preferred-Languages: pt, en
+Canonical: https://caiovsouza48.github.io/.well-known/security.txt
