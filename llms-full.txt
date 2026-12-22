@@ -11,7 +11,7 @@ Senior iOS Engineer with 11 years of native iOS engineering in Swift and SwiftUI
 - Owned SwiftUI features end-to-end — data layer and networking design, implementation, testing, App Store release, and production monitoring — partnering with Product, Design, QA, and backend teams.
 - Refactored the OAuth2 session flow onto Keycloak, fixing refresh-token races with single-flight, and migrated concurrency from RxSwift and Redux to async/await and actors.
 - Helped move the ticket API from ~4 s to milliseconds by migrating to GraphQL with keyset pagination, and co-wrote a Next.js BFF for the app.
-- Led stabilization of a 10-year-old app to 99.99% crash-free sessions.
+- Led stabilization of a 10-year-old app from 87% to 99.99% crash-free sessions.
 - Led SPM modularization of the legacy codebase, splitting the monolith into 12+ modules and establishing mobile engineering standards for a scalable, testable architecture.
 - Brought AI into the development loop: a Linear MCP, in-house skills encoding company standards (code review now focuses on critical business rules, and even cheaper models produce on-standard code), and agentic tooling for feature flags, Crashlytics triage and CI/CD.
 - Improved developer velocity by 33% (6→4 day cycles) and release predictability by removing development bottlenecks and owning pipeline automation.
@@ -75,7 +75,7 @@ Senior iOS Engineer with 11 years of native iOS engineering in Swift and SwiftUI
 - Playwright every 2 minutes, OpenCV computer vision, a state machine with a fallback source, and pytest coverage.
 - 2,200+ followers with no ads; cited by ge Salvador and by X influencers.
 
-- Universidade Católica de Brasília, Bachelor's Degree in Computer Science. BEPiD (UCB and Apple iOS program): 3 apps built with Challenge Based Learning. Undergraduate research paper presented at TISE; thesis on ontologies (OWL, RDF, Neo4j). (2016)
+- Universidade Católica de Brasília, Bachelor's Degree in Computer Science. BEPiD, now Apple Developer Academy: 3 apps built with Challenge Based Learning. Undergraduate research paper presented at TISE; thesis on ontologies (OWL, RDF, Neo4j). (2016)
 - iOS Lead Essentials, Complete senior and lead iOS essentials to develop fully multiplatform scalable applications (2025)
 - AI Engineer, Postgraduate program · ESIC. RAG, multi-agent systems, context engineering, AI governance and observability. (in progress)
 
@@ -86,7 +86,7 @@ Senior iOS Engineer with 11 years of native iOS engineering in Swift and SwiftUI
 - ARCHITECTURE: TCA, MVVM, MVVM-C, Reactive Architecture, RxSwift, Clean Architecture, SOLID Principles, Modular Architecture, VIPER, MVC
 - TESTING: Automated Testing, XCTest, Swift Testing, XCUITest (UI Tests), Unit Testing, Snapshot Testing, TDD
 - CI/CD & OPS: GitHub Actions, XcodeCloud, Fastlane, Bitrise, Jenkins, Git / GitHub, Trunk-Based Dev, Code Signing & Provisioning, App Store Release, Crashlytics, Firebase, Remote Config
-- OTHER: Agentic AI, LLMs, Python, Figma, Scrum, Kanban, Code Review, Mentoring, Technical Documentation, Cross-functional Teams
+- OTHER: Agentic AI, LLMs, Python, Flutter, Figma, Scrum, Kanban, Code Review, Mentoring, Technical Documentation, Cross-functional Teams
 
 ## Engenheiro de Software iOS Sênior (pt-BR)
 
@@ -97,7 +97,7 @@ Engenheiro de Software iOS Sênior com 11 anos de experiência desenvolvendo app
 ### Sympla · Especialista Mobile (iOS) · Julho 2025 — Dezembro 2026 · Remoto
 
 - Liderou a modularização com Swift Package Manager de um app legado de 10 anos, separando o monolito em 12+ módulos e redefinindo padrões de código sem parar as entregas.
-- Liderou a estabilização do app até 99,99% de sessões sem crash.
+- Liderou a estabilização do app de 87% para 99,99% de sessões sem crash.
 - Assumiu features em SwiftUI end-to-end — design técnico, camada de dados e rede, implementação, testes automatizados, release na App Store e monitoramento em produção — junto a Produto, Design, QA e backend.
 - Refatorou a sessão OAuth2 para Keycloak, resolvendo os problemas de refresh token com single-flight, e migrou a concorrência de RxSwift e Redux para async/await e actors.
 - Ajudou a migrar a API de ingressos, de ~4 s para milissegundos, para GraphQL com paginação keyset, e a escrever um BFF em Next.js só para o app.
@@ -159,7 +159,7 @@ Engenheiro de Software iOS Sênior com 11 anos de experiência desenvolvendo app
 - Playwright a cada 2 minutos, visão computacional com OpenCV, máquina de estados com fonte reserva e testes com pytest.
 - 2.200+ seguidores sem anúncio; citado pelo ge Salvador e por influenciadores no X.
 
-- Universidade Católica de Brasília, Bacharelado em Ciência da Computação. BEPiD (programa iOS da UCB com a Apple): 3 apps com Challenge Based Learning. Iniciação científica com artigo apresentado no TISE; TCC com ontologias (OWL, RDF, Neo4j). (2016)
+- Universidade Católica de Brasília, Bacharelado em Ciência da Computação. BEPiD, hoje Apple Developer Academy: 3 apps com Challenge Based Learning. Iniciação científica com artigo apresentado no TISE; TCC com ontologias (OWL, RDF, Neo4j). (2016)
 - iOS Lead Essentials, Formação sênior/lead em desenvolvimento iOS escalável e multiplataforma (2025)
 - AI Engineer, Pós-graduação · ESIC. RAG, sistemas multiagentes, context engineering, governança e observabilidade de IA. (em andamento)
 
@@ -168,4 +168,4 @@ Engenheiro de Software iOS Sênior com 11 anos de experiência desenvolvendo app
 - CONCORRÊNCIA: GCD (Grand Central Dispatch), DispatchQueue, DispatchGroup, Thread Safety, Multithreading, Swift Concurrency (async/await), Actors, Combine, RxSwift
 - TESTES: Testes Unitários, Testes de UI (XCUITest), Snapshot Testing, XCTest, Swift Testing, TDD, Testes de Integração, Prevenção de Flaky Tests
 - CI/CD & QUALIDADE: Integração Contínua (CI), Distribuição Contínua (CD), Fastlane, GitLab CI, GitHub Actions, Bitrise, Jenkins, Xcode Cloud, Automação de Builds e Deploys, SwiftLint, Análise Estática de Código, Danger / SonarQube, Code Signing, Code Review, Git
-- IA & OUTROS: Inteligência Artificial (IA), Machine Learning, LLMs, Agentic AI, LangChain, RAG, Kotlin, Python, Scrum, Kanban, Mentoria
+- IA & OUTROS: Inteligência Artificial (IA), Machine Learning, LLMs, Agentic AI, LangChain, RAG, Kotlin, Flutter, Python, Scrum, Kanban, Mentoria
